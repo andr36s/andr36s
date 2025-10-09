@@ -10,7 +10,11 @@ Combino mi pasión por el software con principios de productividad, aprendizaje 
 
 ## 🚀 Tecnologías y herramientas que estoy utilizando
 
+<div align="center">
+
 [![My Skills](https://skillicons.dev/icons?i=react,vue,nestjs,ts,js,nodejs,express,mongodb,git,docker,vscode)](https://skillicons.dev)
+
+</div>
 
 ---
 
