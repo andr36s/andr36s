@@ -18,7 +18,7 @@ Combino mi pasión por el software con principios de productividad, aprendizaje 
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Estadísticas de GitHub
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=andr36s&show_icons=true&hide_rank=true&theme=tokyonight&custom_title=Contribuciones%20Totales&hide_border=true&include_all_commits=true" />
