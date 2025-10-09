@@ -2,7 +2,7 @@
 
 > “La calidad del software está directamente ligada a la claridad del pensamiento.” – Edsger W. Dijkstra
 
-Soy desarrollador Full Stack, con experiencia en distintas herramientas tecnologicas como NodeJs, JavaScript, Git, y Mongo, React (En curso). Consolidando habilidades técnicas a través de proyectos prácticos y formación autodidacta, expecializandome en el desarrollo de interfaces limpias, lógicas backend estructuradas y documentación clara.
+Soy desarrollador Full Stack, con experiencia en React, NestJS, TypeScript, JavaScript, MongoDB, Git, Docker y VSCode. Consolidando habilidades técnicas a través de proyectos prácticos y formación autodidacta, especializandome en el desarrollo de interfaces limpias, lógicas backend estructuradas con documentación clara.
 
 Combino mi pasión por el software con principios de productividad, aprendizaje efectivo y mejora continua.
 
@@ -21,7 +21,7 @@ Combino mi pasión por el software con principios de productividad, aprendizaje 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=andr36s&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=andr36s&show_icons=true&hide_rank=true&theme=tokyonight&custom_title=Contribuciones%20Totales&hide_border=true&include_all_commits=true" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andr36s&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
@@ -29,9 +29,9 @@ Combino mi pasión por el software con principios de productividad, aprendizaje 
 
 ## 🧩 Proyectos destacados
 
-- [📚 Documentación General](https://github.com/andr36s/documentacion-general): Recopilación estructurada de mis aprendizajes técnicos. Ideal para seguir mi evolución como desarrollador.
-- [📚 Control versiones git](https://github.com/andr36s/control-versiones-git): Gestión avanzada e implementación con Git y GitHub. Control de versiones, ramas, conflictos, merges y flujo de trabajo local/remoto.
-- [📚 Fullstack open](https://github.com/andr36s/fullstack-open): Enfocado en React, APIs con Node.js y Express, bases de datos con MongoDB y el uso de GraphQL como alternativa moderna a REST.
+- [📚 **Documentación General**](https://github.com/andr36s/documentacion-general) Recopilación estructurada de mis aprendizajes técnicos. Ideal para seguir mi evolución como desarrollador.
+- [📚 **Control versiones git**](https://github.com/andr36s/control-versiones-git) Gestión avanzada e implementación con Git y GitHub. Control de versiones, ramas, conflictos, merges y flujo de trabajo local/remoto.
+- [📚 **Fullstack open**](https://github.com/andr36s/fullstack-open) Enfocado en React, APIs con Node.js y Express, bases de datos con MongoDB y el uso de GraphQL como alternativa moderna a REST.
 
 ---
 
