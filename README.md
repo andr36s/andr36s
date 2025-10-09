@@ -2,7 +2,7 @@
 
 > “La calidad del software está directamente ligada a la claridad del pensamiento.” – Edsger W. Dijkstra
 
-Soy desarrollador Full Stack, con experiencia en React, NestJS, TypeScript, JavaScript, MongoDB, Git, Docker y VSCode. Consolidando habilidades técnicas a través de proyectos prácticos y formación autodidacta, especializandome en el desarrollo de interfaces limpias, lógicas backend estructuradas con documentación clara.
+Soy desarrollador Full Stack con experiencia en React, NestJS, TypeScript, JavaScript, MongoDB, Git, Docker y VSCode. He consolidado mis habilidades técnicas a través de proyectos prácticos y formación autodidacta, especializándome en el desarrollo de interfaces limpias, lógicas backend estructuradas y documentación clara.
 
 Combino mi pasión por el software con principios de productividad, aprendizaje efectivo y mejora continua.
 
