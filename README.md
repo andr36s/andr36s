@@ -22,7 +22,7 @@ Combino mi pasión por el software con principios de productividad, aprendizaje 
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=andr36s&show_icons=true&hide_rank=true&theme=tokyonight&hide=contribs&custom_title=Contribuciones%20Totales&hide_border=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andr36s&layout=compact&theme=tokyonight&hide_border=true&custom_title=Idiomas%20más%20usados&hide=css" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andr36s&layout=compact&theme=tokyonight&hide_border=true&custom_title=Idiomas%20más%20usados" />
 </div>
 
 ---
