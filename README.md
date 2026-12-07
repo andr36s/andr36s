@@ -33,26 +33,17 @@ También me interesa la IA aplicada: he construido modelos con Keras y los he ex
 
 ## 🧩 Proyectos destacados
 
-### [💊 FarmaciaDobleA](https://github.com/andr36s/FarmaciaDobleA)
+### [FarmaciaDobleA](https://github.com/andr36s/FarmaciaDobleA)
 Sistema de domicilios para farmacia con JWT y 3 roles, inventario, facturación con IVA y pagos. Calcula rutas de entrega con Dijkstra, detecta fraude (HMAC-SHA256, ventana deslizante) e incluye un microservicio de IA que clasifica transacciones.
 `React` `Node.js` `Express` `MongoDB` `Python` `Keras` `FastAPI`
 
-### [🤟 Señas LSC](https://github.com/andr36s/MVP-senas-lenguaje)
+### [Señas LSC](https://github.com/andr36s/MVP-senas-lenguaje)
 Reconocimiento en tiempo real de 21 letras de la Lengua de Señas Colombiana usando la cámara. Modelo ligero de 70 KB que corre sin GPU ni nube.
 `Python` `Keras` `FastAPI` `MediaPipe`
 
-### [🚗 Car Rental SaaS](https://github.com/andr36s/AlquilerSaaS)
+### [Car Rental SaaS](https://github.com/andr36s/AlquilerSaaS)
 Plataforma de alquiler de vehículos con control de acceso por roles (RBAC), arquitectura en capas, patrones GoF y modelado C4. Proyecto en equipo.
 `React` `Node.js` `Express` `MongoDB` `JWT`
-
----
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=andr36s&show_icons=true&hide_rank=true&theme=tokyonight&hide=contribs&custom_title=Contribuciones%20Totales&hide_border=true&include_all_commits=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andr36s&layout=compact&theme=tokyonight&hide_border=true&custom_title=Lenguajes%20más%20usados&include_all_commits=true" />
-</div>
 
 ---
 
